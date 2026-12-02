@@ -273,3 +273,15 @@ footer a {
     padding-top: 0;
   }
 }
+
+
+h1, h2, h3 {
+  font-family: "Commissioner", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "FLAR" 0,
+    "VOLM" 0;
+}
